@@ -14,7 +14,7 @@ This tool automates the process, acting as a **tireless AI analyst** to catch is
 
 ---
 
-## **Our Approach: Why This Design?**
+## **Approach: Why This Design?**
 
 ### **Why a Direct Python Script?**
 
